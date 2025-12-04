@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Clock</title>
+
+    <style>
+        body {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            font-family: sans-serif;
+            margin-top: 80px;
+        }
+
+        #clock-box {
+            display: inline-block;
+            background: black;
+            padding: 20px 30px;
+            margin-top: 20px;
+            border-radius: 6px;
+            box-shadow: 4px 4px #6d6c6c;
+            text-align: center;
+        }
+
+        #clock {
+            color: rgb(211, 5, 5);
+            font-size: 2.5rem;
+            display: block;
+        }
+
+        #date {
+            color: white;
+            margin-top: 10px;
+            font-size: 1rem;
+            display: block;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <div class="digital_clock">
+        <h2>Digital Clock (IST)</h2>
+
+        <div id="clock-box">
+            <span id="clock"></span>
+            <span id="date"></span>
+        </div>
+    </div>
+
+    <script src="source.js"></script>
+
+</body>
+</html>
